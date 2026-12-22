@@ -1,0 +1,19 @@
+{
+  "name": "Tempo onde eu estiver",
+  "short_name": "Tempo aqui",
+  "description": "Previsão do tempo do lugar onde você estiver, com índices e tábua de maré.",
+  "lang": "pt-BR",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0e86cf",
+  "theme_color": "#0e86cf",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
